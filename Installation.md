@@ -23,10 +23,6 @@ The easiest way to install is via Eclipse Marketplace which is integrated into E
   1. Follow the installation wizard, until installation is complete
   1. Restart Eclipse
 
-## Dropin Installation ##
-Instead of using the recommended update site installation you can use the provided zip file of the latest cppcheclipse, which is available at Downloads, for using it with the dropins folder of Eclipse. To install it, extract the zip file in a new subfolder within the dropins folder. The name of this subfolder can be arbitrary (e.g. cppcheclipse).
-The advantage of this way is, that deinstalling this plugin is as easy as removing the folder from the dropins folder, but there is the disadvantage, that eclipse cannot automatically update those plugins. For more information about this installation method look at http://wiki.eclipse.org/Equinox_p2_Getting_Started#Dropins and http://www.ibm.com/developerworks/opensource/library/os-eclipse-equinox-p2/index.html?ca=dgr-eclpsw02os-eclipse-equinox-p2&S_TACT=105AGX59&S_CMP=GRsiteeclpsw02#N1007A.
-
 # Configuration #
   1. Click on [Preferences->C/C++->cppcheclipse](WorkspacePreferences#General) to setup the path to the cppcheck binary on your computer
 

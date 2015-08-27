@@ -1,5 +1,3 @@
-<wiki:gadget url="http://eclipse-marketplace-gadgets.googlecode.com/svn/files/favorite/v1/gadget.xml" title="Favorite this @ Eclipse Marketplace" width ="200" height ="70" up\_nodeNo="1027" border="0"/>&lt;wiki:gadget url="http://www.ohloh.net/p/463456/widgets/project\_users\_logo.xml" height="43" border="0"/&gt;&lt;wiki:gadget url="http://www.ohloh.net/p/463456/widgets/project\_thin\_badge.xml" height="38" border="0"/&gt;
-
 cppcheclipse is an Eclipse plugin which integrates cppcheck (http://sourceforge.net/projects/cppcheck/) with the CDT project. You can run/configure cppcheck from the Eclipse UI.
 
 Click on [Installation](Installation) for help how to install this plugin.
@@ -26,4 +24,4 @@ cppcheclipse has moved from googlecode.com to eclipselabs.org. Therefore the URL
   * 2009/10/18 - First public version 0.9 of cppcheclipse available
 
 ## Screenshot ##
-![http://cppcheclipse.googlecode.com/svn/images/main.gif](http://cppcheclipse.googlecode.com/svn/images/main.gif)
+![](images/main.gif)

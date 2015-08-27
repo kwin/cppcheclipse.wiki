@@ -24,4 +24,4 @@ cppcheclipse has moved from googlecode.com to eclipselabs.org. Therefore the URL
   * 2009/10/18 - First public version 0.9 of cppcheclipse available
 
 ## Screenshot ##
-![](images/main.gif)
+![Alt](images/main.gif)

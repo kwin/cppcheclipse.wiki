@@ -17,7 +17,7 @@ The easiest way to install is via Eclipse Marketplace which is integrated into E
 
 ## Manually add Eclipse Update Site ##
   1. Click on Help->Install New Software...
-  1. Add the new Update Site http://cppcheclipse.eclipselabs.org.codespot.com/svn/update/
+  1. Add the new Update Site https://dl.bintray.com/cppcheclipse/p2/updates/
   1. Uncheck "Group items by category"
   1. Select cppcheclipse and click on "Next"
   1. Follow the installation wizard, until installation is complete

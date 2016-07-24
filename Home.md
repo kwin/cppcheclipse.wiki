@@ -8,7 +8,7 @@ Latest build status: http://cppcheclipse.ci.cloudbees.com/job/cppcheclipse%20CI/
 
 
 ### New Update Site ###
-cppcheclipse has moved from googlecode.com to eclipselabs.org/googlecode to GitHub. Therefore the URL of the Update Site has changed to https://dl.bintray.com/cppcheclipse/p2/updates/. You have to [add that update site url manually](Installation) in your Eclipse installation, even if you have a previous version of cppcheclipse installed.
+cppcheclipse has moved from eclipselabs.org/googlecode to GitHub. Therefore the URL of the Update Site has changed to https://dl.bintray.com/cppcheclipse/p2/updates/. You have to [add that update site url manually](Installation) in your Eclipse installation, even if you have a previous version of cppcheclipse installed.
 
 ## News ##
   * 2016/07/26 - Version 1.1.0 is the first version being released from Github. The new P2 repository is hosted at bintray. It fixes the following issues: [#72](../issues/72) and [#76](../issues/76). Now at least Java 7 is required for running this plugin. It still supports all Eclipse version up to Neon (4.4) from version 3.6 on.
